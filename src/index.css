@@ -23,7 +23,7 @@ body {
 
 /* === Navbar === */
 nav {
-  background: #1e40af; /* deep blue */
+  background: #80b60c; /* deep blue */
   color: #fff;
   display: flex;
   justify-content: center;
@@ -44,7 +44,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #facc15; /* gold hover */
+  color: #0b0901; /* gold hover */
   transform: translateY(-2px);
 }
 
@@ -61,7 +61,7 @@ nav a:hover {
 
 /* === Headings === */
 h1, h2, h3 {
-  color: #1e3a8a;
+  color: #040701;
   margin-bottom: 16px;
 }
 
@@ -109,7 +109,7 @@ p {
 }
 
 .btn-outline:hover {
-  background-color: #2563eb;
+  background-color: #24c74d;
   color: #fff;
 }
 
